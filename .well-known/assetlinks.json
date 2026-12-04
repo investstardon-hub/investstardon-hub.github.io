@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.blockhavoc.game",
+      "sha256_cert_fingerprints": [
+        "97:05:21:E6:1F:DA:C0:A0:63:B4:2A:97:AC:FA:DE:90:B3:6A:43:12:AE:1C:92:EC:BA:AA:7B:A8:11:54:17:B7",
+        "23:9C:6B:81:FF:EA:B7:B9:85:A3:FE:BE:09:E4:A0:52:5B:59:A2:38:50:31:CD:81:ED:AD:60:4A:7E:A1:BB:8F"
+      ]
+    }
+  }
+]
